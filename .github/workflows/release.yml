@@ -36,11 +36,11 @@ jobs:
             echo "Error: KEYSTORE_BASE64 secret is not set." >&2
             exit 1
           fi
-          echo "$KEYSTORE_BASE64" | base64 --decode > "$RUNNER_TEMP/release.jks"
+          echo "$KEYSTORE_BASE64" | base64 --decode > "$RUNNER_TEMP/release.p12"
 
       - name: Build signed release APK
         env:
-          KEYSTORE_FILE: ${{ runner.temp }}/release.jks
+          KEYSTORE_FILE: ${{ runner.temp }}/release.p12
           KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
           KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
           KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
@@ -48,7 +48,7 @@ jobs:
 
       - name: Remove temporary keystore
         if: always()
-        run: rm -f "$RUNNER_TEMP/release.jks"
+        run: rm -f "$RUNNER_TEMP/release.p12"
 
       - name: Publish GitHub Release
         uses: softprops/action-gh-release@v2

@@ -2,4 +2,5 @@
 <resources>
     <string name="app_name">ClipX</string>
     <string name="clipboard_cleaned">Буфер обмена очищен</string>
+    <string name="tile_label">Очистить буфер</string>
 </resources>

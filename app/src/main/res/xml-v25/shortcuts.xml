@@ -4,6 +4,9 @@
         android:shortcutId="settings"
         android:shortcutShortLabel="@string/settings"
         android:icon="@drawable/ic_baseline_settings_24">
-        <intent android:action="android.settings.ACTION_NOTIFICATION_LISTENER_SETTINGS" />
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetClass="app.abhaydr.clipx.SettingsActivity"
+            android:targetPackage="app.abhaydr.clipx" />
     </shortcut>
 </shortcuts>

@@ -3,4 +3,21 @@
     <string name="app_name">ClipX</string>
     <string name="clipboard_cleaned">Clipboard cleaned</string>
     <string name="settings">Settings</string>
+    <string name="settings_title">ClipX Settings</string>
+    <string name="tile_label">Clean clipboard</string>
+    <string name="quick_actions">Quick actions</string>
+    <string name="clean_now">Clean now</string>
+    <string name="add_qs_tile">Add QS tile</string>
+    <string name="auto_clean_title">Auto-clean on screen off</string>
+    <string name="auto_clean_summary">Uses Notification Listener only to detect screen-off events. All notification types are filtered out.</string>
+    <string name="grant_access">Access</string>
+    <string name="auto_clean_delay_title">Delay after screen off</string>
+    <string name="delay_immediate">Immediate</string>
+    <string name="delay_30s">30 sec</string>
+    <string name="delay_1m">1 min</string>
+    <string name="delay_5m">5 min</string>
+    <string name="haptic_feedback_title">Haptic feedback</string>
+    <string name="haptic_feedback_summary">Vibrate subtly when the clipboard is cleared manually</string>
+    <string name="privacy_title">Privacy &amp; security</string>
+    <string name="privacy_summary">ClipX has no INTERNET permission, never reads or stores clipboard contents, and keeps cloud backups disabled.</string>
 </resources>

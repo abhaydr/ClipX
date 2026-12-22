@@ -2,8 +2,10 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools">
 
+    <uses-permission android:name="android.permission.VIBRATE" />
+
     <application
-        android:allowBackup="true"
+        android:allowBackup="false"
         android:dataExtractionRules="@xml/data_extraction_rules"
         android:fullBackupContent="@xml/backup_rules"
         android:icon="@mipmap/ic_launcher"
@@ -25,6 +27,12 @@
                        android:resource="@xml/shortcuts" />
         </activity>
 
+        <activity
+            android:name=".SettingsActivity"
+            android:exported="false"
+            android:label="@string/settings"
+            android:theme="@style/Theme.ClipX" />
+
         <service
             android:name=".NotificationListenerService"
             android:exported="true"
@@ -36,6 +44,20 @@
                 android:name="android.service.notification.disabled_filter_types"
                 android:value="alerting|conversations|ongoing|silent">
             </meta-data>
+        </service>
+
+        <service
+            android:name=".CleanClipboardTileService"
+            android:exported="true"
+            android:icon="@drawable/ic_tile_clean"
+            android:label="@string/tile_label"
+            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.service.quicksettings.TOGGLEABLE_TILE"
+                android:value="false" />
         </service>
 
     </application>

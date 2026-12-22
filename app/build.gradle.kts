@@ -26,10 +26,15 @@ android {
         create("release") {
             val keystoreFile = System.getenv("KEYSTORE_FILE")
             if (!keystoreFile.isNullOrBlank()) {
+                val ksPassword = System.getenv("KEYSTORE_PASSWORD")
+                val kPassword = System.getenv("KEY_PASSWORD")?.takeIf { it.isNotBlank() } ?: ksPassword
                 storeFile = file(keystoreFile)
-                storePassword = System.getenv("KEYSTORE_PASSWORD")
+                if (keystoreFile.endsWith(".p12", ignoreCase = true) || keystoreFile.endsWith(".pfx", ignoreCase = true)) {
+                    storeType = "PKCS12"
+                }
+                storePassword = ksPassword
                 keyAlias = System.getenv("KEY_ALIAS")
-                keyPassword = System.getenv("KEY_PASSWORD")
+                keyPassword = kPassword
             }
         }
     }

@@ -19,5 +19,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Clipeus"
+rootProject.name = "ClipX"
 include(":app")

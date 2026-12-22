@@ -6,13 +6,13 @@ plugins {
 }
 
 android {
-    namespace = "me.lucky.clipeus"
+    namespace = "app.abhaydr.clipx"
     compileSdk {
         version = release(36)
     }
 
     defaultConfig {
-        applicationId = "me.lucky.clipeus"
+        applicationId = "app.abhaydr.clipx"
         minSdk = 23
         targetSdk = 36
         versionCode = 8
@@ -33,6 +33,11 @@ android {
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17
+    }
+    dependenciesInfo {
+        // Disables dependency metadata when building APKs and AABs (for F-Droid / IzzyOnDroid).
+        includeInApk = false
+        includeInBundle = false
     }
     lint {
         disable.add("MissingTranslation")

@@ -1,4 +1,4 @@
-package me.lucky.clipeus
+package app.abhaydr.clipx
 
 import org.junit.Test
 

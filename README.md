@@ -1,18 +1,9 @@
-# Clipeus
+# ClipX
 
 Clipboard cleaner.
 
 > [!WARNING]
 > It may not work on Samsung. For some reason Samsung doesn't clean clipboard on api call.
-
-[<img
-     src="https://fdroid.gitlab.io/artwork/badge/get-it-on.png"
-     alt="Get it on F-Droid"
-     height="80">](https://f-droid.org/packages/me.lucky.clipeus/)
-[<img
-      src="https://play.google.com/intl/en_us/badges/images/generic/en-play-badge.png"
-      alt="Get it on Google Play"
-      height="80">](https://play.google.com/store/apps/details?id=me.lucky.clipeus)
 
 <img 
      src="fastlane/metadata/android/en-US/images/phoneScreenshots/1.png" 
@@ -35,13 +26,6 @@ screen off event (long tap on the app icon).
 * [ClipeusX](https://github.com/x13a/ClipeusX)
 * [MemoryGuardian](https://github.com/hashemi-hossein/memory-guardian)
 * [ClearClipboard](https://github.com/amnesica/ClearClipboard)
-
-## Localization
-
-[<img
-height="51"
-src="https://badges.crowdin.net/badge/dark/crowdin-on-light@2x.png"
-alt="Crowdin">](https://crowdin.com/project/me-lucky-clipeus)
 
 ## License
 
